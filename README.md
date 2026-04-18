@@ -31,7 +31,7 @@ Edit: After completion of project -
 ## **Build Instructions:**
 
 1. Clone the repository:
-	-  `git clone https://github.com/kavan010/black_hole.git`
+	-  `git clone https://github.com/Hello-Hem/black_hole.git`
 2. CD into the newly cloned directory
 	- `cd ./black_hole` 
 3. Install dependencies with Vcpkg
